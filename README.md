@@ -115,5 +115,5 @@ AI 智能体正在成为新的服务入口。但入口本身没有价值，背�
 ## 致谢
 
 - 灵感来自 [金谷园饺子馆 AI Skill](https://github.com/JinGuYuan/jinguyuan-dumpling-skill)
-- Powered by [@fentai.tech](https://www.fentai.tech)
+- Powered by [fentai.tech]()
 
